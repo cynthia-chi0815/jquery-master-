@@ -35,8 +35,7 @@
         let index = $(this).index();
         $('.nav > li').removeClass('is-active');
         $(this).addClass('is-active');
-        $('.contents > li').hide();
-        $('.contents > li').eq(index).show();
+        $('.contents > li').hide().eq(index).show();
       });
     });
 
